@@ -1,0 +1,317 @@
+body {
+    background-color: #FFFCEB;
+}
+
+.navbar-left svg {
+    width: 17.5px;
+    height: 20px;
+    color: white;
+}
+
+.logo-circle {
+    width: 48px;
+    height: 48px;
+    background-color: #FF5013;
+    border-radius: 50%;
+}
+
+.navbar-right svg {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    
+}
+
+.navbar-right svg:hover {
+    color: #F54900;
+}
+
+
+.profile img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+
+.recipe-details{
+    padding:80px 0;
+}
+
+.recipe-image{
+    position:relative;
+    height:750px;
+    overflow:hidden;
+    border-radius:25px 0 0 25px;
+}
+
+.recipe-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+
+.rating-badge{
+    position:absolute;
+    top:25px;
+    left:25px;
+    z-index:5;
+}
+
+.rating-badge svg {
+    width: 18px;
+    height: 16px;
+    color: #FDC700;
+}
+
+
+.info-card{
+    position:absolute;
+    bottom:25px;
+    left:50%;
+    transform:translateX(-50%);
+    width:90%;
+    padding:25px;
+}
+
+
+.recipe-content{
+    max-height:925px;
+    min-height: 925px;
+    background:#fff;
+    border-radius:0 25px 25px 0;
+    overflow:hidden;
+}
+
+
+.action-btn{
+    width:50px;
+    height:50px;
+    border:none;
+    border-radius:14px;
+    background:#FFEDD4;
+    transition:.3s;
+}
+
+.action-btn:hover{
+    background:#FFD6A7;
+}
+.action-btn svg {
+    width: 12px;
+    height: 16px;
+    color: #F54900;
+}
+
+
+.recipe-alert{
+    background:#FFF4F4;
+    border:none;
+    border-left:5px solid #EF4444;
+    border-radius:12px;
+}
+
+
+.nav-tabs{
+    border:none;
+}
+
+.nav-tabs .nav-link{
+    border:none;
+    color:#6B7280;
+    font-weight:600;
+    padding:15px 20px;
+}
+
+.nav-tabs .nav-link.active{
+    color:#F97316;
+    border-bottom:3px solid #F97316;
+    background:transparent;
+}
+
+
+.ingredients-box{
+    background:#FFF8F1;
+    border-radius:20px;
+    padding:30px;
+    height:350px;
+    overflow-y:auto;
+}
+
+.ingredients-box ul{
+    margin:0;
+    padding:0;
+}
+
+.ingredients-box li{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:18px;
+    font-size:17px;
+}
+
+.ingredients-box li span{
+    min-width:36px;
+    width:36px;
+    height:36px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#F97316;
+    color:#fff;
+    font-weight:bold;
+}
+
+
+.Instructions-box{
+    border-radius:20px;
+    padding:30px;
+    height:350px;
+    overflow-y:auto;
+}
+
+.Instructions-box ul{
+    margin:0;
+    padding:0;
+}
+
+.Instructions-box li{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:18px;
+    font-size:17px;
+}
+
+.Instructions-box li span{
+    min-width:36px;
+    width:36px;
+    height:36px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#F97316;
+    color:#fff;
+    font-weight:bold;
+}
+
+
+
+.row.shadow-lg{
+    border-radius:25px;
+    overflow:hidden;
+}
+
+.nutrition-box{
+    padding:30px;
+    height:350px;
+    overflow-y:auto;
+}
+
+.nutrition-card{
+    width:316px;
+    height:72px;
+    background:#F9FAFB;
+    border:1px solid #e9ecef;
+    border-radius:12px;
+    padding:14px 18px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap: 20px;
+}
+
+
+.nutrition-card h6{
+    margin:0;
+    font-size:15px;
+    color:#6c757d;
+    font-weight:500;
+}
+
+.nutrition-card h4{
+    margin:0;
+    font-size:20px;
+    font-weight:700;
+    color:#111827;
+}
+
+.tips-container{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.tip-card{
+    width: 648px;
+    height: 64px;
+    background: #FFFBEB;
+    border: 1px solid #E5E7EB;
+    border-radius: 12px;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    transition: .3s;
+}
+
+
+
+.tip-card p{
+    margin: 0;
+    font-size: 16px;
+    font-weight: 500;
+    color: #374151;
+}
+
+
+.try-recipe-btn{
+    width: 240px;
+    height: 52px;
+    background: #F97316;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: .3s;
+    margin-bottom: 20px;
+    margin-left: 20px;
+}
+
+.try-recipe-btn:hover{
+    background: #EA580C;
+    color: #fff;
+}
+
+.try-recipe-btn svg{
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+.time-icon svg {
+    width: 30px;
+    height: 32px;
+    color: #FF6900;
+}
+
+.fire-icon svg {
+    width: 30px;
+    height: 32px;
+    color: #FB2C36;
+}
+
+.people-icon svg {
+    width: 30px;
+    height: 32px;
+    color: #2B7FFF;
+}
+
